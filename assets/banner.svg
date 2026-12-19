@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="100%" height="260" role="img" aria-label="Awesome Multinational Enterprise Payroll Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#818cf8" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="260" rx="14" fill="url(#bgGrad)"/>
+
+  <!-- Subtle Background Grid & Animated Flow Lines (kept behind text) -->
+  <g opacity="0.22">
+    <path d="M 0 60 Q 300 20 600 60 T 1200 60" fill="none" stroke="url(#lineGrad)" stroke-width="2">
+      <animate attributeName="d" dur="8s" repeatCount="indefinite"
+        values="M 0 60 Q 300 20 600 60 T 1200 60;
+                M 0 60 Q 300 100 600 60 T 1200 60;
+                M 0 60 Q 300 20 600 60 T 1200 60"/>
+    </path>
+    <path d="M 0 200 Q 300 240 600 200 T 1200 200" fill="none" stroke="url(#lineGrad)" stroke-width="2">
+      <animate attributeName="d" dur="10s" repeatCount="indefinite"
+        values="M 0 200 Q 300 240 600 200 T 1200 200;
+                M 0 200 Q 300 160 600 200 T 1200 200;
+                M 0 200 Q 300 240 600 200 T 1200 200"/>
+    </path>
+  </g>
+
+  <!-- Animated Floating Currency & Compliance Pills on Edges (never overlapping center text) -->
+  <g font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600">
+    <!-- Left edge -->
+    <g transform="translate(45, 42)">
+      <rect width="74" height="26" rx="13" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.5"/>
+      <text x="37" y="17" fill="#38bdf8" text-anchor="middle">USD / EUR</text>
+      <animateTransform attributeName="transform" type="translate" dur="5s" repeatCount="indefinite"
+        values="45,42; 45,34; 45,42"/>
+    </g>
+    <g transform="translate(55, 190)">
+      <rect width="84" height="26" rx="13" fill="#1e293b" stroke="#34d399" stroke-opacity="0.5"/>
+      <text x="42" y="17" fill="#34d399" text-anchor="middle">140+ Ctry</text>
+      <animateTransform attributeName="transform" type="translate" dur="6s" repeatCount="indefinite"
+        values="55,190; 55,198; 55,190"/>
+    </g>
+
+    <!-- Right edge -->
+    <g transform="translate(1070, 44)">
+      <rect width="86" height="26" rx="13" fill="#1e293b" stroke="#818cf8" stroke-opacity="0.5"/>
+      <text x="43" y="17" fill="#818cf8" text-anchor="middle">G2N &amp; Tax</text>
+      <animateTransform attributeName="transform" type="translate" dur="5.5s" repeatCount="indefinite"
+        values="1070,44; 1070,52; 1070,44"/>
+    </g>
+    <g transform="translate(1055, 188)">
+      <rect width="98" height="26" rx="13" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.5"/>
+      <text x="49" y="17" fill="#38bdf8" text-anchor="middle">Open Source</text>
+      <animateTransform attributeName="transform" type="translate" dur="6.5s" repeatCount="indefinite"
+        values="1055,188; 1055,180; 1055,188"/>
+    </g>
+  </g>
+
+  <!-- Foreground Title & Subtitle (always on top, clear of animations) -->
+  <g transform="translate(600, 118)" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+    <text y="0" font-size="34" font-weight="800" fill="#f8fafc" letter-spacing="0.5">
+      Awesome Multinational Enterprise Payroll
+    </text>
+    <rect x="-180" y="16" width="360" height="3" rx="1.5" fill="url(#accentGrad)"/>
+    <text y="46" font-size="16" font-weight="400" fill="#cbd5e1">
+      Curated SaaS Platforms &amp; Open-Source Engines for Multi-Country Compliance &amp; Localization
+    </text>
+  </g>
+</svg>
