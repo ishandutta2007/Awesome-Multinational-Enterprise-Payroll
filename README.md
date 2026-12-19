@@ -1,6 +1,15 @@
-# Awesome-Multinational-Enterprise-Payroll
+![Awesome Multinational Enterprise Payroll Banner](assets/banner.svg)
 
-## Top Multinational Enterprise Payroll Ecosystem
+<p align="left">
+<a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+<a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+<a href="https://github.com/ishandutta2007/Awesome-Multinational-Enterprise-Payroll/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Multinational-Enterprise-Payroll?style=social" alt="GitHub stars"/></a>
+<a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
+# 🌍 Awesome-Multinational-Enterprise-Payroll
+
+## 🏆 Top Multinational Enterprise Payroll Ecosystem
 
 
 
@@ -40,95 +49,43 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## SaaS/Hosted Platforms
+## 📊 Sector Overview & Market Dynamics
+
+The global payroll software and multi-country compliance market is valued at approximately **$13.1B–$13.8B** for standalone payroll software (and **$30.4B–$34.9B** including broader HCM and managed payroll services) in 2025–2026. The sector is **moderately concentrated at the top**—where the top 10 enterprise vendors (led by SAP, ADP, and Workday) capture roughly **60%–64%** of market revenue—while remaining **highly fragmented across the mid-market and regional tiers** due to country-specific tax laws, statutory filings, and emerging EOR/global disrupters.
+
+## ☁️ SaaS/Hosted Platforms
+
+| Platform | Description | Starting Price | Free Tier / Trial Limit | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[SAP SuccessFactors Employee Central Payroll](https://www.sap.com/)** | Payroll integrated with Employee Central—country-specific rule engines, statutory reporting, and compliance. Suited for SAP-centric global organizations. | ~$4.38–$6.30/user/mo (Employee Central core); ~$11/user/mo (Payroll); ~$28–$38/user/mo (full suite) | 30-day guided cloud trial (shared demo tenant with sample data; no admin or configuration rights) | ~€36.8B (~$40B) annual revenue (SAP SE) |
+| **[ADP GlobalView Payroll](https://www.adp.com/)** | Enterprise multi-country payroll with consolidated reporting and local compliance across **140+ countries**. Handles statutory filing, payment, and regulatory updates per jurisdiction. | Enterprise quote-based (custom PEPM + $10k+ setup); small-biz *RUN Powered by ADP* starts at ~$79/mo + $4/employee/mo | No free trial for GlobalView (*RUN Powered by ADP* offers occasional 1–3 month promo trials) | $21.95B annual revenue (FY2026) |
+| **[Workday Global Payroll](https://www.workday.com/)** | Cloud payroll with country-specific calculations and compliance. Workday manages statutory updates and filing per supported jurisdiction. | ~$35–$100+ PEPM (bundled with Core HCM; 3+ year contracts, implementation ~100–150% of Year 1) | No free trial for Global Payroll/HCM (*Workday Adaptive Planning* only offers a 30-day free trial) | $9.55B annual revenue (FY2026) |
+| **[Deel](https://www.deel.com/)** | Global payroll across **130+ countries** with country-specific tax filings and statutory reporting. Handles payments to tax authorities and pension providers on your behalf. | $5/employee/mo (Deel HR); $24–$29/employee/mo (Global Payroll); $49/contractor/mo; $599/employee/mo (EOR) | Free forever for **Deel HR** (core HRIS for up to 200 employees); no free trial for paid Payroll/EOR | $1.4B–$1.5B ARR ($17.3B valuation) |
+| **[TMF Group](https://www.tmf-group.com/)** | **TMF Optix** cloud middleware provides consolidated payroll and HR operations across **150 jurisdictions**—full gross-to-net reports, local payroll processing files, and multi-level approval. | Enterprise quote-based (custom per-country, per-capita + entity setup & sFTP integration fees) | No free tier or free trial (managed service; consultation/demo only) | €962.4M (~$1.04B) annual revenue (2025) |
+| **[Safeguard Global](https://www.safeguardglobal.com/)** | Global payroll and employment outsourcing—uses Gross-to-Net reports during implementation to reconcile parallel runs against existing providers before go-live. | $10/contractor/mo ($5 for 11+); $699/employee/mo (EOR); Global Payroll avg ~$35,000/yr | No free tier or free trial (custom sales consultation & demo only) | ~$300M–$365M est. annual revenue |
+| **[CloudPay](https://www.cloudpay.com/)** | Global payroll consolidation—connects with local payroll providers and Workday to display gross-to-net calculations, error notifications, and cycle status in one interface. | Starts ~$20/employee/mo (PEPM) for baseline multi-country payroll + ERP integration fees | No free tier or free trial (live guided demo upon request) | ~$300M–$310M est. annual revenue ($591M total funding) |
+| **[Neeyamo](https://www.neeyamo.com/)** | Native payroll engines embedded across **117 countries**—processes G2N logic directly without routing through external vendors. | Enterprise quote-based (custom PEPM + one-time setup & statutory deposit fees) | No free tier or free trial (demo/consultation only) | ~$100M–$500M est. annual revenue (private) |
+| **[Papaya Global](https://www.papayaglobal.com/)** | Global workforce platform covering payroll, payments, and compliance in **180+ countries** and **130+ currencies**. Automated G2N file ingestion and consolidated reporting. | $5/contractor/mo (Contractor Mgmt); $29/employee/mo (Payroll Plus); $499/employee/mo (EOR) | No free tier or free trial (guided platform demo only) | $100M+ ARR ($3.7B valuation) |
+| **[Ramco Global Payroll](https://www.ramco.com/)** | Multi-country payroll with statutory compliance, localization packs, and unified payroll processing. | Starts ~$8.00/user/mo (baseline); enterprise custom PEPM quotes for multi-country | No free tier or free trial (live software demo upon request) | $80.73M annual revenue (FY2025–2026) |
 
 
 
-- **[ADP GlobalView Payroll](https://www.adp.com/)**  
+## 💻 Open-Source GitHub Projects
 
-  Enterprise multi-country payroll with consolidated reporting and local compliance across **140+ countries**. Handles statutory filing, payment, and regulatory updates per jurisdiction. The benchmark for large multinational payroll.
+- **[Odoo Payroll](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+  **Open-source ERP with 25 pre-configured payroll localizations**—select your country and Odoo applies the right tax rules and regulations on installation. **Features**: salary structures and types, automated tax calculations and withholdings, compliance with regional tax laws. **Deployment**: Odoo Community is free to self-host; Enterprise adds payroll features. **Best for**: organizations already on Odoo wanting payroll localization without separate HRMS procurement.
 
+- **[Frappe HR](https://github.com/frappe/hrms)** [![GitHub stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
+  **Open-source HR and payroll platform** with **multi-currency payroll**—create salary structures and assignments in different currencies and get gross/net totals in both selected and company currency with exchange rates. **Regional extension**: `apply_regional_deductions` hook lets localization apps append statutory employee deductions and employer contributions during salary-slip computation without monkey-patching. **Best for**: organizations in the Frappe/ERPNext ecosystem wanting multi-currency payroll with a supported regional extension point.
 
+- **[Horilla HRMS](https://github.com/horilla-opensource/horilla)** [![GitHub stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers)  
+  **Open-source HRMS (LGPL-2.1) with v2 payroll engine**. **Features**: configurable salary components in set order, **batch runs by pay period**, **tax packs for India, US, and UK** (standard deductions, rebates, cess), **automatic payslips** (draft generation day after period ends), **Arrears & Recovery** with Excel import, **Tax Working panel** explaining income tax line by line. **Critical caveat**: "Always check the rates against the current law before you pay anyone with them". **Best for**: SMBs wanting a modern payroll engine with country tax packs and payslip explainability.
 
-- **[SAP SuccessFactors Employee Central Payroll](https://www.sap.com/)**  
+- **[OrangeHRM](https://github.com/orangehrm/orangehrm)** [![GitHub stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
+  **Open-source HRMS (GPL-3.0)** widely adopted by global SMBs and mid-market teams for employee management, leave, time tracking, and payroll-ready attendance/salary exports. **Best for**: organizations needing a battle-tested, self-hosted HRIS foundation that integrates with local payroll processors.
 
-  Payroll integrated with Employee Central—country-specific rule engines, statutory reporting, and compliance. Suited for SAP-centric global organizations.
-
-
-
-- **[Workday Global Payroll](https://www.workday.com/)**  
-
-  Cloud payroll with country-specific calculations and compliance. Workday manages statutory updates and filing per supported jurisdiction.
-
-
-
-- **[CloudPay](https://www.cloudpay.com/)**  
-
-  Global payroll consolidation—connects with local payroll providers and Workday to display gross-to-net calculations, error notifications, and cycle status in one interface. Consolidates payroll across multiple vendors.
-
-
-
-- **[Papaya Global](https://www.papayaglobal.com/)**  
-
-  Global workforce platform covering payroll, payments, and compliance in **180+ countries** and **130+ currencies**. Automated G2N file ingestion and consolidated reporting.
-
-
-
-- **[Safeguard Global](https://www.safeguardglobal.com/)**  
-
-  Global payroll and employment outsourcing—uses Gross-to-Net reports during implementation to reconcile parallel runs against existing providers before go-live.
-
-
-
-- **[Neeyamo](https://www.neeyamo.com/)**  
-
-  Native payroll engines embedded across **117 countries**—processes G2N logic directly without routing through external vendors.
-
-
-
-- **[Ramco Global Payroll](https://www.ramco.com/)**  
-
-  Multi-country payroll with statutory compliance, localization packs, and unified payroll processing.
-
-
-
-- **[Deel](https://www.deel.com/)**  
-
-  Global payroll across **130+ countries** with country-specific tax filings and statutory reporting. Handles payments to tax authorities and pension providers on your behalf.
-
-
-
-- **[TMF Group](https://www.tmf-group.com/)**  
-
-  **TMF Optix** cloud middleware provides consolidated payroll and HR operations across **150 jurisdictions**—full gross-to-net reports, local payroll processing files, and multi-level approval.
-
-
-
-## Open-Source GitHub Projects
-
-
-
-- **[Euron Open HRMS](https://github.com/euron-sde-team/euron-open-hrms)**  
-
-  **MIT-licensed, multi-tenant HRMS** with **24 built-in payroll country packs** (India, US, UK in depth) plus a generic engine making **119 countries selectable** . **Payroll features**: country rule packs, salary structures with CTC conventions, professional tax, gratuity, exit pay proration, salary-sheet import, payslip PDFs with QR verification, pay-run history, emailed payslips . **Security**: per-workspace data keys wrapped by KMS, AES-256-GCM encryption for national IDs and bank details, crypto-shredding on purge . **Deployment**: Terraform provisions AWS (VPC, RDS, KMS, SES, ECS Fargate) in one command; same modules provision local emulator for laptop development . **Best for**: organizations wanting a self-hosted, multi-tenant HRMS with broad country-pack coverage and visible security engineering.
-
-
-
-- **[Odoo Payroll](https://github.com/odoo/odoo)**  
-
-  **Open-source ERP with 25 pre-configured payroll localizations**—select your country and Odoo applies the right tax rules and regulations on installation . **Features**: salary structures and types, automated tax calculations and withholdings, compliance with regional tax laws . **Deployment**: Odoo Community is free to self-host; Enterprise adds payroll features. **Best for**: organizations already on Odoo wanting payroll localization without separate HRMS procurement.
-
-
-
-- **[Frappe HR](https://github.com/frappe/hrms)**  
-
-  **Open-source HR and payroll platform** with **multi-currency payroll**—create salary structures and assignments in different currencies and get gross/net totals in both selected and company currency with exchange rates . **Regional extension**: `apply_regional_deductions` hook lets localization apps append statutory employee deductions and employer contributions during salary-slip computation without monkey-patching . **Best for**: organizations in the Frappe/ERPNext ecosystem wanting multi-currency payroll with a supported regional extension point.
-
-
-
-- **[Horilla HRMS](https://github.com/horilla/horilla-hr)**  
-
-  **Open-source HRMS (LGPL-2.1) with v2 payroll engine** . **Features**: configurable salary components in set order, **batch runs by pay period**, **tax packs for India, US, and UK** (standard deductions, rebates, cess), **automatic payslips** (draft generation day after period ends), **Arrears & Recovery** with Excel import, **Tax Working panel** explaining income tax line by line . **Critical caveat**: "Always check the rates against the current law before you pay anyone with them" . **Best for**: SMBs wanting a modern payroll engine with country tax packs and payslip explainability.
+- **[Euron Open HRMS](https://github.com/euron-sde-team/euron-open-hrms)** [![GitHub stars](https://img.shields.io/github/stars/euron-sde-team/euron-open-hrms?style=social&color=white)](https://github.com/euron-sde-team/euron-open-hrms/stargazers)  
+  **MIT-licensed, multi-tenant HRMS** with **24 built-in payroll country packs** (India, US, UK in depth) plus a generic engine making **119 countries selectable**. **Payroll features**: country rule packs, salary structures with CTC conventions, professional tax, gratuity, exit pay proration, salary-sheet import, payslip PDFs with QR verification, pay-run history, emailed payslips. **Security**: per-workspace data keys wrapped by KMS, AES-256-GCM encryption for national IDs and bank details, crypto-shredding on purge. **Deployment**: Terraform provisions AWS (VPC, RDS, KMS, SES, ECS Fargate) in one command; same modules provision local emulator for laptop development. **Best for**: organizations wanting a self-hosted, multi-tenant HRMS with broad country-pack coverage and visible security engineering.
 
 
 
@@ -184,9 +141,19 @@ Star the repo if you find it useful!
 
 
 
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Multinational-Enterprise-Payroll&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Multinational-Enterprise-Payroll&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome Multinational Enterprise Payroll**! 🙏 If you found this curated list helpful:
+- ⭐ **Star** this repository
+- 🍴 **Fork** it to customize or contribute
+- 📢 **Share** it with your network and HR/payroll engineering teams
+- ☕ **Buy me a coffee** via the [GitHub Sponsor Dashboard](https://github.com/sponsors/ishandutta2007)
+
 ---
-
-
 
 **Made for multinational HR leaders, payroll administrators, and developers evaluating global payroll calculation and localization infrastructure.**  
 
